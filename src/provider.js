@@ -84,9 +84,12 @@ export class NebiusProvider {
     model = MODEL_DEFAULT,
     baseUrl = NEBIUS_BASE_URL,
     fetchImpl = globalThis.fetch,
-    temperature = 0.1,
-    maxTokens = 4096,
-    timeoutMs = 120000,
+    // Nemotron 3.5 Super VL recommends its own sampling defaults (vision: temperature 0.6, top_p 0.95);
+    // we only send a temperature when the caller sets one explicitly.
+    temperature = null,
+    // Reasoning tokens share the output budget with the answer, so leave generous room.
+    maxTokens = 16384,
+    timeoutMs = 180000,
     maxRetries = 3,
     jsonMode = true,
     retryBaseMs = 1000,
@@ -105,12 +108,13 @@ export class NebiusProvider {
   }
 
   async complete(messages, { maxTokens, temperature, jsonMode } = {}) {
+    const temp = temperature ?? this.temperature;
     const body = {
       model: this.model,
       messages,
-      temperature: temperature ?? this.temperature,
       max_tokens: maxTokens ?? this.maxTokens,
     };
+    if (temp != null) body.temperature = temp;
     const useJson = jsonMode ?? this.jsonMode;
     if (useJson) body.response_format = { type: 'json_object' };
 
@@ -162,6 +166,12 @@ export class NebiusProvider {
         const choice = data.choices?.[0];
         let content = choice?.message?.content ?? '';
         if (Array.isArray(content)) content = content.map((p) => (typeof p === 'string' ? p : p?.text ?? '')).join('');
+        // A reasoning model can spend the whole output budget thinking: double the budget once.
+        if (!String(content).trim() && choice?.finish_reason === 'length' && body.max_tokens < 32768 && attempt < this.maxRetries) {
+          body.max_tokens = Math.min(32768, body.max_tokens * 2);
+          attempt--;
+          continue;
+        }
         return {
           content,
           reasoning: choice?.message?.reasoning_content ?? null,

@@ -35,7 +35,27 @@ test('NebiusProvider calls the Token Factory chat/completions endpoint directly'
   assert.equal(calls[0].init.headers.Authorization, 'Bearer test-key');
   assert.equal(calls[0].body.model, MODEL_DEFAULT);
   assert.deepEqual(calls[0].body.response_format, { type: 'json_object' });
+  assert.equal(calls[0].body.max_tokens, 16384); // room for reasoning + JSON
+  assert.equal('temperature' in calls[0].body, false); // model's own sampling defaults
   assert.equal(res.usage.prompt_tokens, 100);
+});
+
+test('NebiusProvider doubles the output budget once when reasoning leaves the answer empty', async () => {
+  const budgets = [];
+  let n = 0;
+  const fetchImpl = async (_url, init) => {
+    const body = JSON.parse(init.body);
+    budgets.push(body.max_tokens);
+    n += 1;
+    if (n === 1) {
+      return jsonResponse({ choices: [{ finish_reason: 'length', message: { role: 'assistant', content: '', reasoning_content: 'thinking…' } }], usage: { completion_tokens: 16384 } });
+    }
+    return jsonResponse({ choices: [{ finish_reason: 'stop', message: { role: 'assistant', content: '{"ok":true}' } }], usage: {} });
+  };
+  const provider = new NebiusProvider({ apiKey: 'k', fetchImpl, retryBaseMs: 5 });
+  const res = await provider.completeJSON([{ role: 'user', content: 'x' }]);
+  assert.deepEqual(budgets, [16384, 32768]);
+  assert.deepEqual(res.json, { ok: true });
 });
 
 test('NebiusProvider retries 429 and succeeds', async () => {

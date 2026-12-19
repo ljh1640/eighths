@@ -24,8 +24,8 @@ import { looksLikeCharacterCue, looksLikeSlug, cueName, cleanText, parseHeading,
 
 export const DEFAULT_OPTIONS = {
   maxRepairAttempts: 2,
-  temperature: 0.1,
-  maxTokens: 4096,
+  temperature: null, // null = use the provider's default sampling (recommended for Nemotron 3.5 Super VL)
+  maxTokens: 16384, // reasoning tokens share this budget with the JSON answer
   skipFrontMatter: true,
 };
 

@@ -65,7 +65,10 @@ trust needs numbers that are exact and a clear account of what was checked. Eigh
   same endpoint directly (Token Factory allows CORS).
 - **Model**: `nvidia/Nemotron-3.5-Super-VL` (default; any Token Factory chat model id can be set in
   the API-keys panel or with `--model`). It is used for what it is good at: reading a formatted
-  page, including layout, indentation and dialogue cues.
+  page, including layout, indentation and dialogue cues. Reasoning stays on (Token Factory's
+  default for this model), so requests leave a 16,384-token output budget — reasoning tokens
+  share it with the JSON answer — and no temperature is forced; the model's own sampling default
+  is used. If reasoning ever exhausts the budget, the provider doubles it once and retries.
 - **Nebius AI Cloud** is not needed: the core AI workload is hosted inference, which the hackathon
   rules require to go through Token Factory.
 - **Cost transparency**: the run records prompt/completion tokens and request count, and estimates
