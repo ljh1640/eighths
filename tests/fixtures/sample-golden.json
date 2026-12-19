@@ -1,0 +1,557 @@
+{
+ "title": "The Last Bus Home",
+ "note": "Authored from the screenplay source in scripts/build_sample.py; eighths measured on the PDF layout by src/layout.js.",
+ "pageCount": 7,
+ "sceneCount": 12,
+ "totalEighths": 44,
+ "scenes": [
+  {
+   "number": 1,
+   "heading": "EXT. BUS DEPOT - NIGHT",
+   "headingLine": "1. EXT. BUS DEPOT - NIGHT",
+   "intExt": "EXT",
+   "location": "BUS DEPOT",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 1,
+   "lineIndex": 1,
+   "page": 2,
+   "eighths": 3,
+   "synopsis": "In the rain-soaked depot, driver Mira walks to Bus 47 for her shift.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [
+    "THERMOS",
+    "WRISTWATCH",
+    "SIGN"
+   ],
+   "wardrobe": [
+    "DRIVER'S UNIFORM"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [
+    "RAIN"
+   ],
+   "vfx": [],
+   "sound": [
+    "RAIN"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 2,
+   "heading": "INT. BUS 47 - NIGHT",
+   "headingLine": "2. INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 1,
+   "lineIndex": 11,
+   "page": 2,
+   "eighths": 4,
+   "synopsis": "Mira signs on for the last run of the night and starts Bus 47.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "speaking": true
+    },
+    {
+     "name": "DISPATCHER (V.O.)",
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "THERMOS",
+    "BADGE",
+    "PAPER CRANE"
+   ],
+   "wardrobe": [
+    "JACKET"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "RADIO",
+    "ENGINE"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 3,
+   "heading": "EXT. BUS STOP - NIGHT",
+   "headingLine": "3. EXT. BUS STOP - NIGHT",
+   "intExt": "EXT",
+   "location": "BUS STOP",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 1,
+   "lineIndex": 33,
+   "page": 2,
+   "eighths": 4,
+   "synopsis": "Jun sprints through the rain and catches Mira's last bus.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "BACKPACK",
+    "CRACKED PHONE"
+   ],
+   "wardrobe": [
+    "HOODIE"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [
+    "RAIN"
+   ],
+   "vfx": [],
+   "sound": [
+    "RAIN"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 4,
+   "heading": "INT. BUS 47 - NIGHT",
+   "headingLine": "4. INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 2,
+   "lineIndex": 11,
+   "page": 3,
+   "eighths": 4,
+   "synopsis": "Jun explains the seedling is a gift for his grandmother in hospice.",
+   "cast": [
+    {
+     "name": "JUN",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "CLAY POT",
+    "SEEDLING"
+   ],
+   "wardrobe": [
+    "HOODIE"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "WIPERS"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 5,
+   "heading": "EXT. RIVER BRIDGE - NIGHT",
+   "headingLine": "5. EXT. RIVER BRIDGE - NIGHT",
+   "intExt": "EXT",
+   "location": "RIVER BRIDGE",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 2,
+   "lineIndex": 29,
+   "page": 3,
+   "eighths": 3,
+   "synopsis": "Mira stops the bus on the bridge to rescue a limping stray dog.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [],
+   "wardrobe": [
+    "HOODIE"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [
+    "RAIN"
+   ],
+   "vfx": [],
+   "sound": [
+    "RAIN"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 6,
+   "heading": "INT. BUS 47 - NIGHT",
+   "headingLine": "6. INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 3,
+   "lineIndex": 9,
+   "page": 4,
+   "eighths": 4,
+   "synopsis": "Jun feeds the stray dog while a flood warning crackles over the radio.",
+   "cast": [
+    {
+     "name": "JUN",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "RICE CAKE"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "RADIO WEATHER BROADCAST",
+    "WIPERS"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 7,
+   "heading": "EXT. RIVER BRIDGE - NIGHT",
+   "headingLine": "7. EXT. RIVER BRIDGE - NIGHT",
+   "intExt": "EXT",
+   "location": "RIVER BRIDGE",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 3,
+   "lineIndex": 24,
+   "page": 4,
+   "eighths": 3,
+   "synopsis": "Floodwater closes the bridge; Mira skids, swerves, and refuses to turn back.",
+   "cast": [
+    {
+     "name": "OFFICER",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "FLARE LIGHTS",
+    "BARRICADE"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [
+    "BUS SKID",
+    "BUS SWERVE"
+   ],
+   "sfx": [
+    "RAIN",
+    "FLARES"
+   ],
+   "vfx": [],
+   "sound": [
+    "RAIN"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 8,
+   "heading": "INT. BUS 47 - NIGHT",
+   "headingLine": "8. INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 4,
+   "lineIndex": 7,
+   "page": 5,
+   "eighths": 4,
+   "synopsis": "Mira takes an unmapped back road as Jun's phone receives a call from the hospice.",
+   "cast": [
+    {
+     "name": "JUN",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "CLAY POT",
+    "PHONE"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [
+    "PHONE SCREEN GLOW",
+    "MAP GLITCH"
+   ],
+   "sound": [
+    "PHONE RINGTONE"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 9,
+   "heading": "EXT. ALLEY - DAWN",
+   "headingLine": "9. EXT. ALLEY - DAWN",
+   "intExt": "EXT",
+   "location": "ALLEY",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 4,
+   "lineIndex": 23,
+   "page": 5,
+   "eighths": 4,
+   "synopsis": "A security guard opens a back alley gate so the bus can slip through before it floods.",
+   "cast": [
+    {
+     "name": "JUN",
+     "speaking": true
+    },
+    {
+     "name": "GUARD",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [
+    "KEY RING"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "BLACK CAT",
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [
+    "RAIN"
+   ],
+   "vfx": [],
+   "sound": [
+    "DOG BARK"
+   ],
+   "equipment": []
+  },
+  {
+   "number": 10,
+   "heading": "INT. HOSPICE CORRIDOR - DAWN",
+   "headingLine": "10. INT. HOSPICE CORRIDOR - DAWN",
+   "intExt": "INT",
+   "location": "HOSPICE CORRIDOR",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 5,
+   "lineIndex": 5,
+   "page": 6,
+   "eighths": 4,
+   "synopsis": "Jun talks past a nurse by holding up the seedling, and she lets them in.",
+   "cast": [
+    {
+     "name": "NURSE",
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [
+    "SEEDLING",
+    "CLAY POT"
+   ],
+   "wardrobe": [
+    "HOODIE"
+   ],
+   "makeup": [],
+   "vehicles": [],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [
+    "DOLLY"
+   ]
+  },
+  {
+   "number": 11,
+   "heading": "INT. HOSPICE ROOM - DAWN",
+   "headingLine": "11. INT. HOSPICE ROOM - DAWN",
+   "intExt": "INT",
+   "location": "HOSPICE ROOM",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 5,
+   "lineIndex": 24,
+   "page": 6,
+   "eighths": 5,
+   "synopsis": "Grandma wakes to see Jun, the seedling, and Mira at her door.",
+   "cast": [
+    {
+     "name": "GRANDMA",
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "speaking": false
+    },
+    {
+     "name": "MIRA",
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [
+    "SEEDLING",
+    "CLAY POT"
+   ],
+   "wardrobe": [],
+   "makeup": [
+    "ELDERLY MAKEUP"
+   ],
+   "vehicles": [],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": []
+  },
+  {
+   "number": 12,
+   "heading": "EXT. HOSPICE STEPS - DAWN",
+   "headingLine": "12. EXT. HOSPICE STEPS - DAWN",
+   "intExt": "EXT",
+   "location": "HOSPICE STEPS",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 6,
+   "lineIndex": 7,
+   "page": 7,
+   "eighths": 2,
+   "synopsis": "At sunrise, Jun asks if Mira will come back tomorrow as she drives away.",
+   "cast": [
+    {
+     "name": "JUN",
+     "speaking": true
+    },
+    {
+     "name": "MIRA",
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [
+    "PHONE"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "BUS ENGINE"
+   ],
+   "equipment": []
+  }
+ ]
+}

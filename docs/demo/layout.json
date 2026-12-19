@@ -1,0 +1,1028 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 132,
+     "x": 150,
+     "text": "THE LAST BUS HOME"
+    },
+    {
+     "y": 168,
+     "x": 240,
+     "text": "written by"
+    },
+    {
+     "y": 192,
+     "x": 235,
+     "text": "Junhee Lee"
+    },
+    {
+     "y": 252,
+     "x": 200,
+     "text": "A short film screenplay"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 72,
+     "x": 108,
+     "text": "FADE IN:"
+    },
+    {
+     "y": 108,
+     "x": 108,
+     "text": "1. EXT. BUS DEPOT - NIGHT"
+    },
+    {
+     "y": 132,
+     "x": 108,
+     "text": "Rain. A row of city buses glisten under sodium lamps, parked"
+    },
+    {
+     "y": 144,
+     "x": 108,
+     "text": "in a long silver line."
+    },
+    {
+     "y": 168,
+     "x": 108,
+     "text": "MIRA (20s, driver's uniform) walks toward BUS 47 carrying a"
+    },
+    {
+     "y": 180,
+     "x": 108,
+     "text": "steel thermos. She is the only person in the yard."
+    },
+    {
+     "y": 204,
+     "x": 108,
+     "text": "She stops at the bus door and looks up at the rain, as if it"
+    },
+    {
+     "y": 216,
+     "x": 108,
+     "text": "owes her something."
+    },
+    {
+     "y": 240,
+     "x": 108,
+     "text": "A hand-painted sign beside the gate reads: LAST RUN 12:00."
+    },
+    {
+     "y": 264,
+     "x": 108,
+     "text": "Mira checks her wristwatch. 11:58 P.M. She sighs and climbs"
+    },
+    {
+     "y": 276,
+     "x": 108,
+     "text": "the steps."
+    },
+    {
+     "y": 300,
+     "x": 108,
+     "text": "2. INT. BUS 47 - NIGHT"
+    },
+    {
+     "y": 324,
+     "x": 108,
+     "text": "Mira climbs into the driver's seat and clips her badge to"
+    },
+    {
+     "y": 336,
+     "x": 108,
+     "text": "her jacket. A folded paper crane sits on the dashboard."
+    },
+    {
+     "y": 360,
+     "x": 108,
+     "text": "She pours tea from the thermos into its cap. The radio"
+    },
+    {
+     "y": 372,
+     "x": 108,
+     "text": "hisses."
+    },
+    {
+     "y": 396,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 408,
+     "x": 223,
+     "text": "(into radio)"
+    },
+    {
+     "y": 420,
+     "x": 187,
+     "text": "Driver 47, departing depot. Last"
+    },
+    {
+     "y": 432,
+     "x": 187,
+     "text": "run."
+    },
+    {
+     "y": 456,
+     "x": 266,
+     "text": "DISPATCHER (V.O.)"
+    },
+    {
+     "y": 468,
+     "x": 187,
+     "text": "Copy, 47. Everyone's counting on you"
+    },
+    {
+     "y": 480,
+     "x": 187,
+     "text": "tonight."
+    },
+    {
+     "y": 504,
+     "x": 108,
+     "text": "Mira laughs under her breath. She turns the key; the engine"
+    },
+    {
+     "y": 516,
+     "x": 108,
+     "text": "coughs, then roars."
+    },
+    {
+     "y": 540,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 552,
+     "x": 187,
+     "text": "Tell the depot to keep the lights on"
+    },
+    {
+     "y": 564,
+     "x": 187,
+     "text": "for me."
+    },
+    {
+     "y": 588,
+     "x": 266,
+     "text": "DISPATCHER (V.O.)"
+    },
+    {
+     "y": 600,
+     "x": 187,
+     "text": "Will do. And Mira — drive slow out"
+    },
+    {
+     "y": 612,
+     "x": 187,
+     "text": "there."
+    },
+    {
+     "y": 636,
+     "x": 108,
+     "text": "Mira pulls the paper crane from the dashboard and sets it on"
+    },
+    {
+     "y": 648,
+     "x": 108,
+     "text": "top of the radio."
+    },
+    {
+     "y": 672,
+     "x": 108,
+     "text": "3. EXT. BUS STOP - NIGHT"
+    },
+    {
+     "y": 696,
+     "x": 108,
+     "text": "A bus shelter flickers. JUN (20s, soaked hoodie) runs for"
+    },
+    {
+     "y": 708,
+     "x": 108,
+     "text": "the bus, waving both arms."
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 72,
+     "x": 108,
+     "text": "He carries a backpack and a cracked phone. Water flies off"
+    },
+    {
+     "y": 84,
+     "x": 108,
+     "text": "him with every step."
+    },
+    {
+     "y": 108,
+     "x": 108,
+     "text": "Mira pulls the door open. The hydraulics sigh."
+    },
+    {
+     "y": 132,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 144,
+     "x": 187,
+     "text": "You're lucky."
+    },
+    {
+     "y": 168,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 180,
+     "x": 187,
+     "text": "Last one. Promise."
+    },
+    {
+     "y": 204,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 216,
+     "x": 187,
+     "text": "That's what the last guy said."
+    },
+    {
+     "y": 240,
+     "x": 108,
+     "text": "Jun grins and climbs aboard, dripping on the steps."
+    },
+    {
+     "y": 264,
+     "x": 108,
+     "text": "The door folds shut behind him with a hiss."
+    },
+    {
+     "y": 288,
+     "x": 108,
+     "text": "4. INT. BUS 47 - NIGHT"
+    },
+    {
+     "y": 312,
+     "x": 108,
+     "text": "Jun drops into a seat, dripping. He props a tiny clay pot"
+    },
+    {
+     "y": 324,
+     "x": 108,
+     "text": "with a seedling on his knee."
+    },
+    {
+     "y": 348,
+     "x": 108,
+     "text": "The bus fills with the smell of wet wool and diesel."
+    },
+    {
+     "y": 372,
+     "x": 108,
+     "text": "Mira eyes him in the mirror."
+    },
+    {
+     "y": 396,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 408,
+     "x": 187,
+     "text": "It's for my grandma. She's at the"
+    },
+    {
+     "y": 420,
+     "x": 187,
+     "text": "hospice."
+    },
+    {
+     "y": 444,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 456,
+     "x": 187,
+     "text": "You're carrying a plant on a bus."
+    },
+    {
+     "y": 480,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 492,
+     "x": 187,
+     "text": "She said it blooms at dawn."
+    },
+    {
+     "y": 516,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 528,
+     "x": 187,
+     "text": "Does it have a name?"
+    },
+    {
+     "y": 552,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 564,
+     "x": 187,
+     "text": "She calls it Hope. I think she's"
+    },
+    {
+     "y": 576,
+     "x": 187,
+     "text": "joking."
+    },
+    {
+     "y": 600,
+     "x": 108,
+     "text": "Mira says nothing. She turns up the wipers."
+    },
+    {
+     "y": 624,
+     "x": 108,
+     "text": "5. EXT. RIVER BRIDGE - NIGHT"
+    },
+    {
+     "y": 648,
+     "x": 108,
+     "text": "Rain hammers the bridge. The bus rolls past empty"
+    },
+    {
+     "y": 660,
+     "x": 108,
+     "text": "streetlights."
+    },
+    {
+     "y": 684,
+     "x": 108,
+     "text": "On the shoulder, a STRAY DOG limps through the downpour, one"
+    },
+    {
+     "y": 696,
+     "x": 108,
+     "text": "paw held up."
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 72,
+     "x": 108,
+     "text": "Mira slows. The bus drifts to a stop."
+    },
+    {
+     "y": 96,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 108,
+     "x": 187,
+     "text": "One stop only."
+    },
+    {
+     "y": 132,
+     "x": 108,
+     "text": "Jun pulls the dog inside, wrapping it in his hoodie."
+    },
+    {
+     "y": 156,
+     "x": 108,
+     "text": "The dog shakes itself all over the dashboard."
+    },
+    {
+     "y": 180,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 192,
+     "x": 187,
+     "text": "It's getting a bath on my bus."
+    },
+    {
+     "y": 216,
+     "x": 108,
+     "text": "Mira bites her lip and flicks the wiper switch. The bus"
+    },
+    {
+     "y": 228,
+     "x": 108,
+     "text": "pulls away."
+    },
+    {
+     "y": 252,
+     "x": 108,
+     "text": "6. INT. BUS 47 - NIGHT"
+    },
+    {
+     "y": 276,
+     "x": 108,
+     "text": "The dog curls on the floor, shivering. Jun feeds it half a"
+    },
+    {
+     "y": 288,
+     "x": 108,
+     "text": "rice cake."
+    },
+    {
+     "y": 312,
+     "x": 108,
+     "text": "Mira glances at the mirror, hiding a smile."
+    },
+    {
+     "y": 336,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 348,
+     "x": 187,
+     "text": "You do this every night?"
+    },
+    {
+     "y": 372,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 384,
+     "x": 187,
+     "text": "Only when it rains."
+    },
+    {
+     "y": 408,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 420,
+     "x": 187,
+     "text": "Does the dog have a name?"
+    },
+    {
+     "y": 444,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 456,
+     "x": 187,
+     "text": "Ticket."
+    },
+    {
+     "y": 480,
+     "x": 108,
+     "text": "She adjusts the radio. A weather broadcast crackles — a"
+    },
+    {
+     "y": 492,
+     "x": 108,
+     "text": "flood warning for the river bridge."
+    },
+    {
+     "y": 516,
+     "x": 108,
+     "text": "The wipers beat like a clock."
+    },
+    {
+     "y": 540,
+     "x": 108,
+     "text": "7. EXT. RIVER BRIDGE - NIGHT"
+    },
+    {
+     "y": 564,
+     "x": 108,
+     "text": "The bridge ahead is flooded. Water laps across the asphalt."
+    },
+    {
+     "y": 588,
+     "x": 108,
+     "text": "A police barricade: two flare lights and an OFFICER waving"
+    },
+    {
+     "y": 600,
+     "x": 108,
+     "text": "both arms."
+    },
+    {
+     "y": 624,
+     "x": 108,
+     "text": "The bus skids. Mira wrenches the wheel — the bus swings hard"
+    },
+    {
+     "y": 636,
+     "x": 108,
+     "text": "and its side mirror tears off."
+    },
+    {
+     "y": 660,
+     "x": 266,
+     "text": "OFFICER"
+    },
+    {
+     "y": 672,
+     "x": 187,
+     "text": "Bridge is out! Turn back!"
+    },
+    {
+     "y": 696,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 708,
+     "x": 187,
+     "text": "Open the other lane."
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 72,
+     "x": 266,
+     "text": "OFFICER"
+    },
+    {
+     "y": 84,
+     "x": 187,
+     "text": "There is no other lane!"
+    },
+    {
+     "y": 108,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 120,
+     "x": 223,
+     "text": "(quiet)"
+    },
+    {
+     "y": 132,
+     "x": 187,
+     "text": "I can't. I'm the last bus home."
+    },
+    {
+     "y": 156,
+     "x": 108,
+     "text": "She backs the bus off the bridge, tires spinning on the wet"
+    },
+    {
+     "y": 168,
+     "x": 108,
+     "text": "road."
+    },
+    {
+     "y": 192,
+     "x": 108,
+     "text": "8. INT. BUS 47 - NIGHT"
+    },
+    {
+     "y": 216,
+     "x": 108,
+     "text": "Mira pulls the wheel and the bus turns onto a narrow old"
+    },
+    {
+     "y": 228,
+     "x": 108,
+     "text": "road."
+    },
+    {
+     "y": 252,
+     "x": 108,
+     "text": "Jun clutches the clay pot. The dog stands, ears pricked."
+    },
+    {
+     "y": 276,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 288,
+     "x": 187,
+     "text": "This road's not on the map."
+    },
+    {
+     "y": 312,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 324,
+     "x": 187,
+     "text": "My road."
+    },
+    {
+     "y": 348,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 360,
+     "x": 187,
+     "text": "You always drive this way?"
+    },
+    {
+     "y": 384,
+     "x": 266,
+     "text": "MIRA"
+    },
+    {
+     "y": 396,
+     "x": 187,
+     "text": "Since before you were born."
+    },
+    {
+     "y": 420,
+     "x": 108,
+     "text": "Jun's phone lights up — the map glitches, then an incoming"
+    },
+    {
+     "y": 432,
+     "x": 108,
+     "text": "call from GRANDMA HOSPICE."
+    },
+    {
+     "y": 456,
+     "x": 108,
+     "text": "The radio dissolves into static. The dog growls at the"
+    },
+    {
+     "y": 468,
+     "x": 108,
+     "text": "windshield."
+    },
+    {
+     "y": 492,
+     "x": 108,
+     "text": "9. EXT. ALLEY - DAWN"
+    },
+    {
+     "y": 516,
+     "x": 108,
+     "text": "Rain thins. The bus squeezes between shuttered market"
+    },
+    {
+     "y": 528,
+     "x": 108,
+     "text": "stalls."
+    },
+    {
+     "y": 552,
+     "x": 108,
+     "text": "A black cat watches from a wall; the dog barks."
+    },
+    {
+     "y": 576,
+     "x": 108,
+     "text": "An old SECURITY GUARD unlocks a back gate with a huge key"
+    },
+    {
+     "y": 588,
+     "x": 108,
+     "text": "ring."
+    },
+    {
+     "y": 612,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 624,
+     "x": 187,
+     "text": "There! The back gate!"
+    },
+    {
+     "y": 648,
+     "x": 266,
+     "text": "GUARD"
+    },
+    {
+     "y": 660,
+     "x": 187,
+     "text": "That's a city bus."
+    },
+    {
+     "y": 684,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 696,
+     "x": 187,
+     "text": "It's a rescue bus."
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 72,
+     "x": 266,
+     "text": "GUARD"
+    },
+    {
+     "y": 84,
+     "x": 187,
+     "text": "Move it. The lane floods in ten"
+    },
+    {
+     "y": 96,
+     "x": 187,
+     "text": "minutes."
+    },
+    {
+     "y": 120,
+     "x": 108,
+     "text": "Mira eases the bus through the gate. The mirrorless side"
+    },
+    {
+     "y": 132,
+     "x": 108,
+     "text": "scrapes the brick."
+    },
+    {
+     "y": 156,
+     "x": 108,
+     "text": "10. INT. HOSPICE CORRIDOR - DAWN"
+    },
+    {
+     "y": 180,
+     "x": 108,
+     "text": "A steady tracking shot follows Mira and Jun down the"
+    },
+    {
+     "y": 192,
+     "x": 108,
+     "text": "corridor. The dog stays by the door."
+    },
+    {
+     "y": 216,
+     "x": 108,
+     "text": "A NURSE looks up from the desk."
+    },
+    {
+     "y": 240,
+     "x": 266,
+     "text": "NURSE"
+    },
+    {
+     "y": 252,
+     "x": 187,
+     "text": "Visiting hours ended at eight."
+    },
+    {
+     "y": 276,
+     "x": 108,
+     "text": "Jun holds up the dripping seedling."
+    },
+    {
+     "y": 300,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 312,
+     "x": 187,
+     "text": "She said it blooms at dawn."
+    },
+    {
+     "y": 336,
+     "x": 266,
+     "text": "NURSE"
+    },
+    {
+     "y": 348,
+     "x": 187,
+     "text": "Are you family?"
+    },
+    {
+     "y": 372,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 384,
+     "x": 187,
+     "text": "I'm her grandson."
+    },
+    {
+     "y": 408,
+     "x": 266,
+     "text": "NURSE"
+    },
+    {
+     "y": 420,
+     "x": 187,
+     "text": "And the driver?"
+    },
+    {
+     "y": 444,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 456,
+     "x": 187,
+     "text": "She's with me."
+    },
+    {
+     "y": 480,
+     "x": 108,
+     "text": "The nurse looks at the window light, then waves them"
+    },
+    {
+     "y": 492,
+     "x": 108,
+     "text": "through."
+    },
+    {
+     "y": 516,
+     "x": 108,
+     "text": "11. INT. HOSPICE ROOM - DAWN"
+    },
+    {
+     "y": 540,
+     "x": 108,
+     "text": "A small room. GRANDMA (80s) lies in a bed by the window. Jun"
+    },
+    {
+     "y": 552,
+     "x": 108,
+     "text": "sets the seedling on the sill."
+    },
+    {
+     "y": 576,
+     "x": 108,
+     "text": "Grandma opens her eyes and smiles."
+    },
+    {
+     "y": 600,
+     "x": 266,
+     "text": "GRANDMA"
+    },
+    {
+     "y": 612,
+     "x": 187,
+     "text": "You're late."
+    },
+    {
+     "y": 636,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 648,
+     "x": 187,
+     "text": "The bridge was flooded."
+    },
+    {
+     "y": 672,
+     "x": 266,
+     "text": "GRANDMA"
+    },
+    {
+     "y": 684,
+     "x": 187,
+     "text": "Then you're right on time."
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "width": 612,
+   "height": 792,
+   "lines": [
+    {
+     "y": 72,
+     "x": 266,
+     "text": "GRANDMA"
+    },
+    {
+     "y": 84,
+     "x": 187,
+     "text": "You brought the bus driver too?"
+    },
+    {
+     "y": 108,
+     "x": 108,
+     "text": "Mira, at the door, nods."
+    },
+    {
+     "y": 132,
+     "x": 266,
+     "text": "GRANDMA"
+    },
+    {
+     "y": 144,
+     "x": 187,
+     "text": "Told you. The last bus home always"
+    },
+    {
+     "y": 156,
+     "x": 187,
+     "text": "comes."
+    },
+    {
+     "y": 180,
+     "x": 108,
+     "text": "Sunlight touches the seedling's first white petal."
+    },
+    {
+     "y": 204,
+     "x": 108,
+     "text": "12. EXT. HOSPICE STEPS - DAWN"
+    },
+    {
+     "y": 228,
+     "x": 108,
+     "text": "Sunrise over the river. Mira climbs back into BUS 47; the"
+    },
+    {
+     "y": 240,
+     "x": 108,
+     "text": "stray dog trots at her heel."
+    },
+    {
+     "y": 264,
+     "x": 108,
+     "text": "Jun waves from the steps, phone in hand."
+    },
+    {
+     "y": 288,
+     "x": 266,
+     "text": "JUN"
+    },
+    {
+     "y": 300,
+     "x": 187,
+     "text": "Same time tomorrow?"
+    },
+    {
+     "y": 324,
+     "x": 108,
+     "text": "Mira smiles and closes the door."
+    },
+    {
+     "y": 348,
+     "x": 108,
+     "text": "The bus pulls away into the morning, the dog's tail thumping"
+    },
+    {
+     "y": 360,
+     "x": 108,
+     "text": "the driver's seat."
+    },
+    {
+     "y": 384,
+     "x": 475.2,
+     "text": "FADE OUT."
+    },
+    {
+     "y": 408,
+     "x": 489.6,
+     "text": "THE END"
+    }
+   ]
+  }
+ ]
+}

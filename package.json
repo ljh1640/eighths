@@ -1,0 +1,20 @@
+{
+  "name": "eighths",
+  "version": "1.0.0",
+  "description": "Eighths — an AI script breakdown agent for film pre-production. Reads screenplay pages with Nemotron 3.5 Super VL on Nebius Token Factory, measures page eighths from layout, checks its own work, and builds a stripboard schedule.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "eighths": "cli/eighths.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "demo": "node cli/eighths.mjs --prepared docs/demo --out docs/demo --title \"The Last Bus Home\" --tavily --city Gimhae",
+    "serve": "node cli/serve.mjs",
+    "build:sample": "python3 scripts/build_sample.py && node scripts/make_golden.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

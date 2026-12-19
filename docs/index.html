@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eighths — the AI script breakdown that shows its work</title>
+  <meta name="description" content="Eighths reads a screenplay PDF with Nemotron 3.5 Super VL on Nebius Token Factory, measures every scene on the eighth-page ruler, checks its own work, repairs what fails, and builds a stripboard schedule." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1b19'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f4f1ea' font-family='Georgia,serif'%3E%E2%85%9B%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">⅛</span>
+      <span class="brand-word">EIGHTHS</span>
+      <span class="brand-tag">script breakdown that shows its work</span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#breakdown" data-nav="breakdown">Breakdown</a>
+      <a href="#schedule" data-nav="schedule">Schedule</a>
+      <a href="#checks" data-nav="checks">Self-checks</a>
+      <a href="#locations" data-nav="locations">Locations</a>
+      <button id="settingsBtn" class="btn btn-ghost" type="button">API keys</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Nebius AI Builder Hackathon · <span class="mono">nvidia/Nemotron-3.5-Super-VL</span> on Nebius Token Factory</p>
+        <h1>Read the script like a first AD.</h1>
+        <p class="lede">Drop in a screenplay PDF. Eighths reads every page with a vision-language model, measures each scene on the classic <strong>eighth-of-a-page</strong> ruler from the PDF's own text geometry, checks what it extracted, sends its mistakes back for repair, and lays the scenes out as a stripboard shoot schedule.</p>
+        <div class="steps">
+          <span class="step"><b>1</b> Read page</span>
+          <span class="step-arrow">→</span>
+          <span class="step"><b>2</b> Measure in code</span>
+          <span class="step-arrow">→</span>
+          <span class="step"><b>3</b> Check</span>
+          <span class="step-arrow">→</span>
+          <span class="step"><b>4</b> Repair</span>
+        </div>
+      </div>
+
+      <div class="runbox">
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Choose a screenplay PDF">
+          <div class="drop-icon">⤓</div>
+          <div><strong>Drop a screenplay PDF</strong><br /><span class="muted">or click to choose · pages are read in your browser</span></div>
+          <input id="fileInput" type="file" accept="application/pdf,.pdf" hidden />
+        </div>
+        <div class="runbox-actions">
+          <button id="loadDemoBtn" class="btn btn-primary" type="button">Load the sample breakdown</button>
+          <a class="btn btn-link" href="demo/sample-script.pdf" target="_blank" rel="noopener">sample script PDF ↓</a>
+        </div>
+        <p class="fineprint">Sample: an original short film, <em>The Last Bus Home</em> (12 scenes, 7 pages). The live run calls Nebius Token Factory straight from this page with your key; nothing passes through any other server.</p>
+      </div>
+    </section>
+
+    <section id="settingsPanel" class="panel settings" hidden>
+      <div class="panel-head">
+        <h2>API keys &amp; settings</h2>
+        <button id="closeSettingsBtn" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div class="settings-grid">
+        <label>Nebius Token Factory API key
+          <input id="nebiusKey" type="password" placeholder="paste your Nebius Token Factory key" autocomplete="off" />
+          <small>Required for a live run. Get one at tokenfactory.nebius.com → API keys. Stored only in this browser's localStorage.</small>
+        </label>
+        <label>Tavily API key <span class="muted">(optional)</span>
+          <input id="tavilyKey" type="password" placeholder="paste a Tavily key for location notes" autocomplete="off" />
+          <small>Used for one search per location (Best Use of Tavily). Stored only in this browser.</small>
+        </label>
+        <label>Model id (Nebius Token Factory)
+          <input id="modelId" type="text" spellcheck="false" />
+        </label>
+        <label>City for location notes
+          <input id="city" type="text" placeholder="e.g. Gimhae" />
+        </label>
+      </div>
+      <div class="settings-actions">
+        <button id="saveSettingsBtn" class="btn btn-primary" type="button">Save</button>
+        <button id="clearSettingsBtn" class="btn btn-ghost" type="button">Forget keys</button>
+        <span id="settingsSaved" class="muted" hidden>Saved in this browser.</span>
+      </div>
+    </section>
+
+    <section id="status" class="status" hidden></section>
+
+    <section id="overview" class="overview" hidden>
+      <div class="overview-head">
+        <div>
+          <p class="eyebrow" id="ovEyebrow"></p>
+          <h2 id="ovTitle"></h2>
+        </div>
+        <div class="overview-meta" id="ovMeta"></div>
+      </div>
+      <div class="metrics" id="metrics"></div>
+      <div class="checks-strip" id="checksStrip"></div>
+    </section>
+
+    <section id="breakdown" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Scene breakdown</h2>
+        <div class="panel-tools">
+          <span class="muted small" id="breakdownNote"></span>
+        </div>
+      </div>
+      <div id="sceneList" class="scene-list"></div>
+    </section>
+
+    <section id="schedule" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Stripboard &amp; shoot schedule</h2>
+        <div class="panel-tools">
+          <label class="inline-field">Max eighths per day
+            <select id="maxEighthsSelect">
+              <option value="16">16/8 · 2 pages</option>
+              <option value="24">24/8 · 3 pages</option>
+              <option value="32" selected>32/8 · 4 pages</option>
+              <option value="40">40/8 · 5 pages</option>
+              <option value="48">48/8 · 6 pages</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="scheduleBody"></div>
+    </section>
+
+    <section id="checks" class="panel" hidden>
+      <div class="panel-head">
+        <h2>What the agent checked about its own work</h2>
+        <span class="muted small">deterministic checks run in code, not by the model</span>
+      </div>
+      <div id="checkList" class="check-list"></div>
+      <details id="traceDetails" class="trace">
+        <summary>Agent trace <span id="traceCount" class="muted"></span></summary>
+        <div class="table-scroll"><table id="traceTable" class="trace-table"></table></div>
+      </details>
+    </section>
+
+    <section id="locations" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Location notes <span class="badge badge-tavily">Tavily</span></h2>
+        <span class="muted small">one runtime search per set · permit &amp; public-location guidance</span>
+      </div>
+      <div id="locationList" class="location-list"></div>
+    </section>
+
+    <section id="export" class="panel export" hidden>
+      <h2>Take it with you</h2>
+      <div class="export-actions">
+        <button id="dlCsv" class="btn btn-primary" type="button">Download breakdown.csv</button>
+        <button id="dlJson" class="btn" type="button">Download run.json</button>
+        <button id="dlMd" class="btn" type="button">Download report.md</button>
+      </div>
+      <p class="fineprint">CSV opens in Excel / Google Sheets as a classic breakdown sheet. <code>run.json</code> keeps every scene, check and trace step.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Eighths</strong> · built for the Nebius AI Builder Hackathon ·
+      model <span class="mono">nvidia/Nemotron-3.5-Super-VL</span> via Nebius Token Factory ·
+      location notes via Tavily ·
+      <a href="https://github.com/ljh1640/eighths" target="_blank" rel="noopener">source on GitHub</a>
+    </div>
+    <div class="muted small">MIT License · 1/8 page = 81pt on US Letter · “the last bus home always comes.”</div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
