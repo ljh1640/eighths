@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><body><pre id="out">loading</pre>
+<script type="module">
+import { pdfToPages } from './pdf-layout.js';
+try {
+  const buf = await (await fetch('demo/sample-script.pdf')).arrayBuffer();
+  const { layout, thumbs } = await pdfToPages(buf);
+  const summary = {
+    pages: layout.pages.length,
+    thumbs: thumbs.length,
+    thumb0len: thumbs[0].length,
+    perPage: layout.pages.map(p => ({ page: p.page, w: p.width, h: p.height, lines: p.lines.length, first: p.lines[0]?.text?.slice(0, 45), y0: p.lines[0]?.y, x0: p.lines[0]?.x })),
+    p2head: layout.pages[1]?.lines.slice(0, 6).map(l => [Math.round(l.y), Math.round(l.x), l.text.slice(0, 50)])
+  };
+  document.getElementById('out').textContent = JSON.stringify(summary, null, 1);
+} catch (e) { document.getElementById('out').textContent = 'ERR ' + (e.stack || e); }
+</script></body>
