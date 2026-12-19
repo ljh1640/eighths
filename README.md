@@ -103,7 +103,7 @@ cli/
 docs/               the GitHub Pages web app (uses the same src via docs/core)
   index.html, app.js, styles.css, pdf-layout.js, core/, vendor/pdf.js, demo/
 scripts/            sample screenplay builder, golden generator, web build, offline preview
-tests/              45 node:test cases (agent, verifier, ruler, schedule, provider, reports)
+tests/              47 node:test cases (agent, verifier, ruler, schedule, provider, reports, CLI end to end)
 ```
 
 ## Quickstart
@@ -146,14 +146,16 @@ node cli/serve.mjs --port 8080   # → http://localhost:8080/
 ### 4. Tests
 
 ```sh
-npm test          # node --test tests/*.test.mjs  (45 tests, no network, no API key)
+npm test          # node --test tests/*.test.mjs  (47 tests, no network, no API key)
 ```
 
 The tests drive the whole agent with a scripted `MockProvider` that answers from the authored
 golden breakdown (`tests/fixtures/sample-golden.json`), including a model that misses a scene on
 the first read and gets repaired, one that never fixes it (checks go red instead of crashing),
 invalid JSON, continuation pages, provider retries/auth failures, scheduling invariants and report
-escaping.
+escaping. `tests/cli-e2e.test.mjs` runs the real CLI (including PyMuPDF PDF rendering) against a
+local stand-in for the Token Factory HTTP API (`NEBIUS_BASE_URL`), so the HTTP client and output
+files are exercised without a live key.
 
 ## The sample script
 

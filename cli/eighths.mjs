@@ -61,7 +61,8 @@ Options:
 
 Environment:
   NEBIUS_API_KEY       required — create one at https://tokenfactory.nebius.com
-  TAVILY_API_KEY       only with --tavily — create one at https://app.tavily.com`);
+  TAVILY_API_KEY       only with --tavily — create one at https://app.tavily.com
+  NEBIUS_BASE_URL      optional override, only for local tests (defaults to Nebius Token Factory)`);
 }
 
 function dataUrlFromFile(file) {
@@ -135,7 +136,8 @@ async function runWith(prepared, { args, outDir, model, maxRepairAttempts, maxEi
     console.error('NEBIUS_API_KEY is not set. Create a key at https://tokenfactory.nebius.com and run:\n  NEBIUS_API_KEY=... node cli/eighths.mjs <script.pdf>');
     process.exit(2);
   }
-  const provider = new NebiusProvider({ apiKey, model });
+  // NEBIUS_BASE_URL exists only for local stand-in servers in tests; it defaults to Token Factory.
+  const provider = new NebiusProvider({ apiKey, model, baseUrl: process.env.NEBIUS_BASE_URL || undefined });
   const onEvent = quiet
     ? undefined
     : (e) => {
