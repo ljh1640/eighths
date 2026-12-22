@@ -1,0 +1,199 @@
+{
+ "provider": "tavily",
+ "city": "Gimhae",
+ "createdAt": "2026-12-22T05:08:12.939Z",
+ "queries": [
+  {
+   "location": "BUS DEPOT",
+   "query": "film shooting permit location BUS DEPOT Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/faq/faq.html",
+     "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+     "score": 0.3935598
+    },
+    {
+     "title": "BFC (Busan Film Commission)",
+     "url": "https://www.koreanfilm.or.kr/jsp/locKorea/filmOrgView.jsp?seq=2",
+     "content": "www.bfc.or.kr ＊ Subway stations and public facilities well organized and accessible for shooting as they are backed by a highly supportiveadministration＊ A variety of local scenes and bystreets with nostalgic landscapesIncentive programs open to international productions ＊ Filming location tips and provision of photos…",
+     "score": 0.36421204
+    },
+    {
+     "title": "Film Friendly Texas",
+     "url": "https://egrants@gov.texas.gov/film/page/fftx_overview",
+     "content": "# Film Friendly Texas ## Certification Steps: 3. Pass administratively enforceable filming guidelines that promote media production in a way that is both mutually beneficial for residents and industry professionals alike. View a sample document. 4. Submit photos of a minimum of five (5) filming locations in your commu…",
+     "score": 0.35745537
+    }
+   ]
+  },
+  {
+   "location": "BUS 47",
+   "query": "film shooting permit location BUS 47 Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+     "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+     "score": 0.43080574
+    },
+    {
+     "title": "Filming in Korea: Permits, Drones, Visas | Ace Production",
+     "url": "https://www.acepro.kr/filming-in-korea",
+     "content": "# Filming in Korea: what international producers ask before they come. ## Do you need a filming permit in Korea? ## In this guide There is no national or city-wide film permit in Korea. Every location is cleared separately with whoever controls it: a private owner for a café, house, office or factory; the district off…",
+     "score": 0.3710227
+    },
+    {
+     "title": "BFC (Busan Film Commission)",
+     "url": "https://www.koreanfilm.or.kr/jsp/locKorea/filmOrgView.jsp?seq=2",
+     "content": "www.bfc.or.kr ＊ Subway stations and public facilities well organized and accessible for shooting as they are backed by a highly supportiveadministration＊ A variety of local scenes and bystreets with nostalgic landscapesIncentive programs open to international productions ＊ Filming location tips and provision of photos…",
+     "score": 0.36863297
+    }
+   ]
+  },
+  {
+   "location": "BUS STOP",
+   "query": "film shooting permit location BUS STOP Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/faq/faq.html",
+     "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+     "score": 0.3935598
+    },
+    {
+     "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+     "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+     "content": "My Art My Rules # Do you need a permit to film or photograph in Japan? As of October 14, 2026: Filming on Japan's public roads needs a road use permit (dōro shiyō kyoka) from the police, the National Police Agency says. The Japan Film Commission says it helps productions get shooting permits. [...] ## Rules Location s…",
+     "score": 0.36749724
+    },
+    {
+     "title": "Attracting Film Production",
+     "url": "https://cdn.film.ca.gov/wp-content/uploads/2021/01/CFC-Attracting-Film-Production.pdf",
+     "content": "# table of contents ## introduction: what is film development? In most cases, the production manager, retained by the producer to hire staff and crew for a project, develops the shooting schedule and determines the necessity, cost and duration of a location shoot. Location scouts investigate possible sites, often with…",
+     "score": 0.34875605
+    }
+   ]
+  },
+  {
+   "location": "RIVER BRIDGE",
+   "query": "film shooting permit location RIVER BRIDGE Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+     "url": "https://www.acepro.kr/services/locations",
+     "content": "# Locations and permissions across Korea. Ace Production scouts locations and arranges shooting permissions across Korea for international productions. Korea has no central film permit: every location is cleared with its owner, district office or managing body, with regional film commissions helping on public space. […",
+     "score": 0.36863297
+    },
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/faq/faq.html",
+     "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+     "score": 0.3682921
+    },
+    {
+     "title": "Portugal Film Fixers for Lisbon, Porto & Island Shoots",
+     "url": "https://hoodlum.tv/where-we-work/film-production-support-in-portugal",
+     "content": "# Ultimate Filming Guide for Portugal ## Processing Time: 2 weeks ### Cost: Varies depending on nationality and embassy ### Issuing Organization: * Local administrative authorities, central government, municipalities, site owners, police, and other entities with jurisdiction * Portugal Film Commission (coordination an…",
+     "score": 0.33633107
+    }
+   ]
+  },
+  {
+   "location": "ALLEY",
+   "query": "film shooting permit location ALLEY Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+     "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+     "content": "# Do you need a permit to film or photograph in Japan? ## Rules Location shooting support runs through local film commissions, which are part of the nationwide Japan Film Commission network. Sources: Japan Film Commission (JFC): regional film commissions Checked against the official source on October 6, 2026. The Nati…",
+     "score": 0.41436553
+    },
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/faq/faq.html",
+     "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+     "score": 0.4055076
+    },
+    {
+     "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+     "url": "https://www.acepro.kr/services/locations",
+     "content": "# Locations and permissions across Korea. ## Permissions in Korea Korea does not issue one film permit. Each location is cleared separately: - Streets, parks and public buildings go through the district office (구청) or the managing agency, and in Seoul, Busan, Jeju and other regions the film commission can support the …",
+     "score": 0.39332676
+    }
+   ]
+  },
+  {
+   "location": "HOSPICE CORRIDOR",
+   "query": "film shooting permit location HOSPICE CORRIDOR Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+     "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+     "score": 0.42387533
+    },
+    {
+     "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+     "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+     "content": "# Do you need a permit to film or photograph in Japan? ## Rules Location shooting support runs through local film commissions, which are part of the nationwide Japan Film Commission network. Sources: Japan Film Commission (JFC): regional film commissions Checked against the official source on October 6, 2026. The Nati…",
+     "score": 0.39682758
+    },
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/faq/faq.html",
+     "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+     "score": 0.3938512
+    }
+   ]
+  },
+  {
+   "location": "HOSPICE ROOM",
+   "query": "film shooting permit location HOSPICE ROOM Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+     "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+     "score": 0.4115838
+    },
+    {
+     "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+     "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+     "content": "My Art My Rules # Do you need a permit to film or photograph in Japan? As of October 14, 2026: Filming on Japan's public roads needs a road use permit (dōro shiyō kyoka) from the police, the National Police Agency says. The Japan Film Commission says it helps productions get shooting permits. [...] ## Rules Location s…",
+     "score": 0.3986405
+    },
+    {
+     "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+     "url": "https://www.acepro.kr/services/locations",
+     "content": "# Locations and permissions across Korea. Ace Production scouts locations and arranges shooting permissions across Korea for international productions. Korea has no central film permit: every location is cleared with its owner, district office or managing body, with regional film commissions helping on public space. […",
+     "score": 0.38786423
+    }
+   ]
+  },
+  {
+   "location": "HOSPICE STEPS",
+   "query": "film shooting permit location HOSPICE STEPS Gimhae — public location rules, filming guidelines, local film commission",
+   "results": [
+    {
+     "title": "Korea Film Commissions & Industry Network",
+     "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+     "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+     "score": 0.4318837
+    },
+    {
+     "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+     "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+     "content": "# Do you need a permit to film or photograph in Japan? ## Rules Location shooting support runs through local film commissions, which are part of the nationwide Japan Film Commission network. Sources: Japan Film Commission (JFC): regional film commissions Checked against the official source on October 6, 2026. The Nati…",
+     "score": 0.41750893
+    },
+    {
+     "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+     "url": "https://www.acepro.kr/services/locations",
+     "content": "# Locations and permissions across Korea. ## Permissions in Korea Korea does not issue one film permit. Each location is cleared separately: - Streets, parks and public buildings go through the district office (구청) or the managing agency, and in Seoul, Busan, Jeju and other regions the film commission can support the …",
+     "score": 0.40756917
+    }
+   ]
+  }
+ ]
+}

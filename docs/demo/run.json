@@ -1,0 +1,1396 @@
+{
+ "version": 1,
+ "meta": {
+  "tool": "Eighths",
+  "source": "The Last Bus Home",
+  "model": "nvidia/Nemotron-3.5-Super-VL",
+  "provider": "Nebius Token Factory",
+  "createdAt": "2026-12-22T05:08:00.942Z",
+  "pageCount": 7,
+  "sceneCount": 12,
+  "totalEighths": 44,
+  "options": {
+   "maxRepairAttempts": 2,
+   "temperature": null
+  }
+ },
+ "pages": [
+  {
+   "page": 1,
+   "role": "skipped",
+   "lineCount": 4
+  },
+  {
+   "page": 2,
+   "role": "scenes",
+   "lineCount": 36,
+   "scenes": 3,
+   "attempts": 1
+  },
+  {
+   "page": 3,
+   "role": "scenes",
+   "lineCount": 34,
+   "scenes": 2,
+   "attempts": 1
+  },
+  {
+   "page": 4,
+   "role": "scenes",
+   "lineCount": 34,
+   "scenes": 2,
+   "attempts": 1
+  },
+  {
+   "page": 5,
+   "role": "scenes",
+   "lineCount": 35,
+   "scenes": 2,
+   "attempts": 1
+  },
+  {
+   "page": 6,
+   "role": "scenes",
+   "lineCount": 34,
+   "scenes": 2,
+   "attempts": 2
+  },
+  {
+   "page": 7,
+   "role": "scenes",
+   "lineCount": 18,
+   "scenes": 1,
+   "attempts": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "sceneNumber": "1",
+   "heading": "EXT. BUS DEPOT - NIGHT",
+   "intExt": "EXT",
+   "location": "BUS DEPOT",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 1,
+   "page": 2,
+   "lineIndex": 1,
+   "lineNumber": 2,
+   "recoveredLine": false,
+   "synopsis": "Mira walks through a rainy bus depot toward Bus 47 at night.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [
+    "STEEL THERMOS",
+    "WRISTWATCH"
+   ],
+   "wardrobe": [
+    "DRIVER'S UNIFORM"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "CITY BUSES",
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [
+    "RAIN RIG"
+   ],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "Action continues into INT. BUS 47.",
+   "evidence": "MIRA (20s, driver's uniform) walks toward BUS 47 carrying a steel thermos.",
+   "continuedPages": [],
+   "eighths": 3,
+   "startEighth": 8
+  },
+  {
+   "id": 2,
+   "sceneNumber": "2",
+   "heading": "INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 1,
+   "page": 2,
+   "lineIndex": 11,
+   "lineNumber": 12,
+   "recoveredLine": false,
+   "synopsis": "Mira boards Bus 47, makes tea, and talks to dispatch over the radio.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "DISPATCHER",
+     "tags": [
+      "V.O."
+     ],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "BADGE",
+    "PAPER CRANE",
+    "THERMOS",
+    "TEA CAP",
+    "RADIO",
+    "KEY"
+   ],
+   "wardrobe": [
+    "JACKET"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "RADIO HISS"
+   ],
+   "equipment": [],
+   "notes": "",
+   "evidence": "She pours tea from the thermos into its cap. The radio hisses.",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 11
+  },
+  {
+   "id": 3,
+   "sceneNumber": "3",
+   "heading": "EXT. BUS STOP - NIGHT",
+   "intExt": "EXT",
+   "location": "BUS STOP",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 1,
+   "page": 2,
+   "lineIndex": 33,
+   "lineNumber": 34,
+   "recoveredLine": false,
+   "synopsis": "Jun runs toward a bus at a flickering shelter in the rain.",
+   "cast": [
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": false
+    }
+   ],
+   "extras": [],
+   "props": [],
+   "wardrobe": [
+    "SOAKED HOODIE"
+   ],
+   "makeup": [],
+   "vehicles": [],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "Scene continues on next page.",
+   "evidence": "JUN (20s, soaked hoodie) runs for the bus, waving both arms.",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 15
+  },
+  {
+   "id": 4,
+   "sceneNumber": "4",
+   "heading": "INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 2,
+   "page": 3,
+   "lineIndex": 11,
+   "lineNumber": 12,
+   "recoveredLine": false,
+   "synopsis": "Jun boards Bus 47 with a clay pot and seedling, telling Mira it's for his grandma at hospice.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "CLAY POT",
+    "SEEDLING"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "",
+   "evidence": "Jun drops into a seat, dripping. He props a tiny clay pot with a seedling on his knee.",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 19
+  },
+  {
+   "id": 5,
+   "sceneNumber": "5",
+   "heading": "EXT. RIVER BRIDGE - NIGHT",
+   "intExt": "EXT",
+   "location": "RIVER BRIDGE",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 2,
+   "page": 3,
+   "lineIndex": 29,
+   "lineNumber": 30,
+   "recoveredLine": false,
+   "synopsis": "Rain hammers a river bridge as a bus passes and a stray dog limps on the shoulder.",
+   "cast": [],
+   "extras": [],
+   "props": [],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS"
+   ],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [
+    "RAIN"
+   ],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "",
+   "evidence": "On the shoulder, a STRAY DOG limps through the downpour, one paw held up.",
+   "continuedPages": [],
+   "eighths": 3,
+   "startEighth": 23
+  },
+  {
+   "id": 6,
+   "sceneNumber": "6",
+   "heading": "INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 3,
+   "page": 4,
+   "lineIndex": 9,
+   "lineNumber": 10,
+   "recoveredLine": false,
+   "synopsis": "Mira and Jun ride a bus with a dog as a flood warning plays on the radio.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "DOG",
+    "RICE CAKE",
+    "RADIO"
+   ],
+   "wardrobe": [
+    "HOODIE"
+   ],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "WEATHER BROADCAST"
+   ],
+   "equipment": [],
+   "notes": "Action before heading belongs to previous scene.",
+   "evidence": "She adjusts the radio. A weather broadcast crackles",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 26
+  },
+  {
+   "id": 7,
+   "sceneNumber": "7",
+   "heading": "EXT. RIVER BRIDGE - NIGHT",
+   "intExt": "EXT",
+   "location": "RIVER BRIDGE",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 3,
+   "page": 4,
+   "lineIndex": 24,
+   "lineNumber": 25,
+   "recoveredLine": false,
+   "synopsis": "The bus approaches a flooded bridge barricade and skids, tearing off a side mirror.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "OFFICER",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "POLICE BARRICADE",
+    "FLARE LIGHTS",
+    "SIDE MIRROR"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS"
+   ],
+   "animals": [],
+   "stunts": [
+    "BUS SKIDS"
+   ],
+   "sfx": [
+    "FLARE LIGHTS"
+   ],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "Follows bus interior scene.",
+   "evidence": "The bus skids. Mira wrenches the wheel — the bus swings hard and its side mirror tears off.",
+   "continuedPages": [],
+   "eighths": 3,
+   "startEighth": 30
+  },
+  {
+   "id": 8,
+   "sceneNumber": "8",
+   "heading": "INT. BUS 47 - NIGHT",
+   "intExt": "INT",
+   "location": "BUS 47",
+   "timeOfDay": "NIGHT",
+   "timeBucket": "NIGHT",
+   "pageIndex": 4,
+   "page": 5,
+   "lineIndex": 7,
+   "lineNumber": 8,
+   "recoveredLine": false,
+   "synopsis": "Mira drives the bus onto a narrow road while Jun holds a clay pot and the dog stands alert.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "CLAY POT",
+    "PHONE",
+    "MAP",
+    "RADIO"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [
+    "INCOMING CALL",
+    "RADIO STATIC"
+   ],
+   "equipment": [],
+   "notes": "Continues action from previous page bridge scene.",
+   "evidence": "Mira pulls the wheel and the bus turns onto a narrow old road.",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 33
+  },
+  {
+   "id": 9,
+   "sceneNumber": "9",
+   "heading": "EXT. ALLEY - DAWN",
+   "intExt": "EXT",
+   "location": "ALLEY",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 4,
+   "page": 5,
+   "lineIndex": 23,
+   "lineNumber": 24,
+   "recoveredLine": false,
+   "synopsis": "The bus squeezes between shuttered market stalls as a security guard unlocks a back gate.",
+   "cast": [
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "GUARD",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "KEY RING",
+    "BACK GATE"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "BLACK CAT",
+    "DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "",
+   "evidence": "An old SECURITY GUARD unlocks a back gate with a huge key ring.",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 37
+  },
+  {
+   "id": 10,
+   "sceneNumber": "10",
+   "heading": "INT. HOSPICE CORRIDOR - DAWN",
+   "intExt": "INT",
+   "location": "HOSPICE CORRIDOR",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 5,
+   "page": 6,
+   "lineIndex": 5,
+   "lineNumber": 6,
+   "recoveredLine": false,
+   "synopsis": "Mira and Jun move down a hospice corridor while a nurse questions them.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": false
+    },
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "NURSE",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "SEEDLING"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [],
+   "animals": [
+    "DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [
+    "DOLLY"
+   ],
+   "notes": "Steady tracking shot required; dog stays by door.",
+   "evidence": "A steady tracking shot follows Mira and Jun down the corridor. The dog stays by the door.",
+   "continuedPages": [],
+   "eighths": 4,
+   "startEighth": 41
+  },
+  {
+   "id": 11,
+   "sceneNumber": "11",
+   "heading": "INT. HOSPICE ROOM - DAWN",
+   "intExt": "INT",
+   "location": "HOSPICE ROOM",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 5,
+   "page": 6,
+   "lineIndex": 24,
+   "lineNumber": 25,
+   "recoveredLine": false,
+   "synopsis": "Grandma lies in bed while Jun places a seedling on the window sill.",
+   "cast": [
+    {
+     "name": "GRANDMA",
+     "tags": [],
+     "speaking": true
+    },
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "SEEDLING"
+   ],
+   "wardrobe": [],
+   "makeup": [
+    "AGE MAKEUP"
+   ],
+   "vehicles": [],
+   "animals": [],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "Scene continues to next page.",
+   "evidence": "GRANDMA (80s) lies in a bed by the window.",
+   "continuedPages": [],
+   "eighths": 5,
+   "startEighth": 45
+  },
+  {
+   "id": 12,
+   "sceneNumber": "12",
+   "heading": "EXT. HOSPICE STEPS - DAWN",
+   "intExt": "EXT",
+   "location": "HOSPICE STEPS",
+   "timeOfDay": "DAWN",
+   "timeBucket": "DAWN",
+   "pageIndex": 6,
+   "page": 7,
+   "lineIndex": 7,
+   "lineNumber": 8,
+   "recoveredLine": false,
+   "synopsis": "Mira boards Bus 47 at sunrise as Jun waves goodbye from the hospice steps.",
+   "cast": [
+    {
+     "name": "MIRA",
+     "tags": [],
+     "speaking": false
+    },
+    {
+     "name": "JUN",
+     "tags": [],
+     "speaking": true
+    }
+   ],
+   "extras": [],
+   "props": [
+    "PHONE"
+   ],
+   "wardrobe": [],
+   "makeup": [],
+   "vehicles": [
+    "BUS 47"
+   ],
+   "animals": [
+    "STRAY DOG"
+   ],
+   "stunts": [],
+   "sfx": [],
+   "vfx": [],
+   "sound": [],
+   "equipment": [],
+   "notes": "Final scene of script.",
+   "evidence": "Sunrise over the river. Mira climbs back into BUS 47; the stray dog trots at her heel.",
+   "continuedPages": [],
+   "eighths": 2,
+   "startEighth": 50
+  }
+ ],
+ "castSummary": [
+  {
+   "name": "JUN",
+   "scenes": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eighths": 31,
+   "speakingScenes": 7,
+   "tags": []
+  },
+  {
+   "name": "MIRA",
+   "scenes": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10,
+    12
+   ],
+   "eighths": 28,
+   "speakingScenes": 5,
+   "tags": []
+  },
+  {
+   "name": "GRANDMA",
+   "scenes": [
+    11
+   ],
+   "eighths": 5,
+   "speakingScenes": 1,
+   "tags": []
+  },
+  {
+   "name": "DISPATCHER",
+   "scenes": [
+    2
+   ],
+   "eighths": 4,
+   "speakingScenes": 1,
+   "tags": [
+    "V.O."
+   ]
+  },
+  {
+   "name": "GUARD",
+   "scenes": [
+    9
+   ],
+   "eighths": 4,
+   "speakingScenes": 1,
+   "tags": []
+  },
+  {
+   "name": "NURSE",
+   "scenes": [
+    10
+   ],
+   "eighths": 4,
+   "speakingScenes": 1,
+   "tags": []
+  },
+  {
+   "name": "OFFICER",
+   "scenes": [
+    7
+   ],
+   "eighths": 3,
+   "speakingScenes": 1,
+   "tags": []
+  }
+ ],
+ "locations": [
+  {
+   "location": "BUS DEPOT",
+   "scenes": [
+    1
+   ],
+   "eighths": 3,
+   "intExt": [
+    "EXT"
+   ],
+   "buckets": [
+    "NIGHT"
+   ]
+  },
+  {
+   "location": "BUS 47",
+   "scenes": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "eighths": 16,
+   "intExt": [
+    "INT"
+   ],
+   "buckets": [
+    "NIGHT"
+   ]
+  },
+  {
+   "location": "BUS STOP",
+   "scenes": [
+    3
+   ],
+   "eighths": 4,
+   "intExt": [
+    "EXT"
+   ],
+   "buckets": [
+    "NIGHT"
+   ]
+  },
+  {
+   "location": "RIVER BRIDGE",
+   "scenes": [
+    5,
+    7
+   ],
+   "eighths": 6,
+   "intExt": [
+    "EXT"
+   ],
+   "buckets": [
+    "NIGHT"
+   ]
+  },
+  {
+   "location": "ALLEY",
+   "scenes": [
+    9
+   ],
+   "eighths": 4,
+   "intExt": [
+    "EXT"
+   ],
+   "buckets": [
+    "DAWN"
+   ]
+  },
+  {
+   "location": "HOSPICE CORRIDOR",
+   "scenes": [
+    10
+   ],
+   "eighths": 4,
+   "intExt": [
+    "INT"
+   ],
+   "buckets": [
+    "DAWN"
+   ]
+  },
+  {
+   "location": "HOSPICE ROOM",
+   "scenes": [
+    11
+   ],
+   "eighths": 5,
+   "intExt": [
+    "INT"
+   ],
+   "buckets": [
+    "DAWN"
+   ]
+  },
+  {
+   "location": "HOSPICE STEPS",
+   "scenes": [
+    12
+   ],
+   "eighths": 2,
+   "intExt": [
+    "EXT"
+   ],
+   "buckets": [
+    "DAWN"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "ruler",
+   "label": "Eighth-page ruler",
+   "status": "pass",
+   "detail": "12 scenes measured on the 1/8-page grid from PDF text geometry. Σ scene eighths = 44/8, ending at the script's last printed line. Positions come from the layout, not from the model."
+  },
+  {
+   "id": "slug_coverage",
+   "label": "Heading coverage",
+   "status": "pass",
+   "detail": "12/12 heading-like lines on 7 pages were anchored to an extracted scene."
+  },
+  {
+   "id": "cast_grounding",
+   "label": "Cast grounded in text",
+   "status": "pass",
+   "detail": "Every cast member named in the breakdown appears in the screenplay text on the page where the scene starts."
+  },
+  {
+   "id": "cues",
+   "label": "Dialogue cues captured",
+   "status": "pass",
+   "detail": "14 character cues found on scene pages are all present in the cast lists."
+  },
+  {
+   "id": "repair",
+   "label": "Self-repair loop",
+   "status": "pass",
+   "detail": "5 page(s) passed on the first read; 1 page(s) were sent back to the model with specific complaints and re-checked; 0 issue(s) remain after 1 repair turn(s)."
+  },
+  {
+   "id": "continuation",
+   "label": "Continuation pages",
+   "status": "pass",
+   "detail": "0 page(s) without a heading were checked for elements continuing an open scene; 1 front-matter page(s) skipped."
+  },
+  {
+   "id": "numbering",
+   "label": "Scene numbering",
+   "status": "pass",
+   "detail": "No duplicated printed scene numbers."
+  }
+ ],
+ "trace": [
+  {
+   "step": "start",
+   "status": "info",
+   "detail": "Reading 7 page(s) with nvidia/Nemotron-3.5-Super-VL",
+   "at": "2026-12-22T05:06:44.742Z"
+  },
+  {
+   "step": "skip",
+   "page": 1,
+   "status": "info",
+   "detail": "No scene heading before the first scene — treated as title/front matter.",
+   "at": "2026-12-22T05:06:44.750Z"
+  },
+  {
+   "step": "read",
+   "page": 2,
+   "attempt": 1,
+   "status": "working",
+   "detail": "Reading page 2/7",
+   "at": "2026-12-22T05:06:44.753Z"
+  },
+  {
+   "step": "check",
+   "page": 2,
+   "attempt": 1,
+   "status": "ok",
+   "detail": "3 scene(s) found; all deterministic checks passed.",
+   "issues": [],
+   "at": "2026-12-22T05:07:00.692Z"
+  },
+  {
+   "step": "read",
+   "page": 3,
+   "attempt": 1,
+   "status": "working",
+   "detail": "Reading page 3/7",
+   "at": "2026-12-22T05:07:00.693Z"
+  },
+  {
+   "step": "check",
+   "page": 3,
+   "attempt": 1,
+   "status": "ok",
+   "detail": "2 scene(s) found; all deterministic checks passed.",
+   "issues": [],
+   "at": "2026-12-22T05:07:14.953Z"
+  },
+  {
+   "step": "read",
+   "page": 4,
+   "attempt": 1,
+   "status": "working",
+   "detail": "Reading page 4/7",
+   "at": "2026-12-22T05:07:14.954Z"
+  },
+  {
+   "step": "check",
+   "page": 4,
+   "attempt": 1,
+   "status": "ok",
+   "detail": "2 scene(s) found; all deterministic checks passed.",
+   "issues": [],
+   "at": "2026-12-22T05:07:25.070Z"
+  },
+  {
+   "step": "read",
+   "page": 5,
+   "attempt": 1,
+   "status": "working",
+   "detail": "Reading page 5/7",
+   "at": "2026-12-22T05:07:25.070Z"
+  },
+  {
+   "step": "check",
+   "page": 5,
+   "attempt": 1,
+   "status": "ok",
+   "detail": "2 scene(s) found; all deterministic checks passed.",
+   "issues": [],
+   "at": "2026-12-22T05:07:33.919Z"
+  },
+  {
+   "step": "read",
+   "page": 6,
+   "attempt": 1,
+   "status": "working",
+   "detail": "Reading page 6/7",
+   "at": "2026-12-22T05:07:33.919Z"
+  },
+  {
+   "step": "check",
+   "page": 6,
+   "attempt": 1,
+   "status": "error",
+   "detail": "2 scene(s) found; 1 check(s) failed: cue_missed",
+   "issues": [
+    {
+     "code": "cue_missed",
+     "message": "Line L10 is a character cue for \"NURSE\" (dialogue follows), but NURSE is not in the cast of any scene extracted from this page."
+    }
+   ],
+   "at": "2026-12-22T05:07:48.391Z"
+  },
+  {
+   "step": "repair",
+   "page": 6,
+   "attempt": 1,
+   "status": "repair",
+   "detail": "Sending 1 complaint(s) back to the model: cue_missed",
+   "at": "2026-12-22T05:07:48.391Z"
+  },
+  {
+   "step": "read",
+   "page": 6,
+   "attempt": 2,
+   "status": "working",
+   "detail": "Repair turn 1 for page 6",
+   "at": "2026-12-22T05:07:48.392Z"
+  },
+  {
+   "step": "check",
+   "page": 6,
+   "attempt": 2,
+   "status": "ok",
+   "detail": "2 scene(s) found; all deterministic checks passed.",
+   "issues": [],
+   "at": "2026-12-22T05:07:54.495Z"
+  },
+  {
+   "step": "read",
+   "page": 7,
+   "attempt": 1,
+   "status": "working",
+   "detail": "Reading page 7/7",
+   "at": "2026-12-22T05:07:54.495Z"
+  },
+  {
+   "step": "check",
+   "page": 7,
+   "attempt": 1,
+   "status": "ok",
+   "detail": "1 scene(s) found; all deterministic checks passed.",
+   "issues": [],
+   "at": "2026-12-22T05:08:00.592Z"
+  },
+  {
+   "step": "done",
+   "status": "ok",
+   "detail": "12 scenes · 44/8 pages · 8 location(s) · 7 cast · 7 model request(s)",
+   "at": "2026-12-22T05:08:00.941Z"
+  }
+ ],
+ "usage": {
+  "requests": 7,
+  "prompt_tokens": 16341,
+  "completion_tokens": 21000,
+  "total_tokens": 37341,
+  "latencyMs": 75828,
+  "costUSD": 0.0238023
+ },
+ "unresolvedIssues": [],
+ "schedule": {
+  "maxEighthsPerDay": 32,
+  "totalEighths": 44,
+  "totalPages": 5.5,
+  "dayCount": 2,
+  "averageEighthsPerDay": 22,
+  "totalCompanyMoves": 6,
+  "days": [
+   {
+    "day": 1,
+    "strips": [
+     2,
+     4,
+     6,
+     8,
+     5,
+     7,
+     11,
+     3
+    ],
+    "eighths": 31,
+    "pages": 3.875,
+    "utilization": 0.96875,
+    "locations": [
+     "BUS 47",
+     "RIVER BRIDGE",
+     "HOSPICE ROOM",
+     "BUS STOP"
+    ],
+    "companyMoves": 3,
+    "cast": [
+     "DISPATCHER",
+     "GRANDMA",
+     "JUN",
+     "MIRA",
+     "OFFICER"
+    ],
+    "hasNight": true,
+    "hasDay": true,
+    "warnings": [
+     "Day and night scenes on the same day — check natural light and overtime.",
+     "Stunts on this day (scenes 7) — schedule a stunt rehearsal and a safety supervisor."
+    ]
+   },
+   {
+    "day": 2,
+    "strips": [
+     9,
+     10,
+     1,
+     12
+    ],
+    "eighths": 13,
+    "pages": 1.625,
+    "utilization": 0.40625,
+    "locations": [
+     "ALLEY",
+     "HOSPICE CORRIDOR",
+     "BUS DEPOT",
+     "HOSPICE STEPS"
+    ],
+    "companyMoves": 3,
+    "cast": [
+     "GUARD",
+     "JUN",
+     "MIRA",
+     "NURSE"
+    ],
+    "hasNight": true,
+    "hasDay": true,
+    "warnings": [
+     "Day and night scenes on the same day — check natural light and overtime."
+    ]
+   }
+  ],
+  "castDays": [
+   {
+    "name": "JUN",
+    "days": [
+     1,
+     2
+    ]
+   },
+   {
+    "name": "MIRA",
+    "days": [
+     1,
+     2
+    ]
+   },
+   {
+    "name": "DISPATCHER",
+    "days": [
+     1
+    ]
+   },
+   {
+    "name": "GRANDMA",
+    "days": [
+     1
+    ]
+   },
+   {
+    "name": "GUARD",
+    "days": [
+     2
+    ]
+   },
+   {
+    "name": "NURSE",
+    "days": [
+     2
+    ]
+   },
+   {
+    "name": "OFFICER",
+    "days": [
+     1
+    ]
+   }
+  ],
+  "order": [
+   2,
+   4,
+   6,
+   8,
+   5,
+   7,
+   11,
+   3,
+   9,
+   10,
+   1,
+   12
+  ]
+ },
+ "locationIntel": {
+  "provider": "tavily",
+  "city": "Gimhae",
+  "createdAt": "2026-12-22T05:08:12.939Z",
+  "queries": [
+   {
+    "location": "BUS DEPOT",
+    "query": "film shooting permit location BUS DEPOT Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/faq/faq.html",
+      "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+      "score": 0.3935598
+     },
+     {
+      "title": "BFC (Busan Film Commission)",
+      "url": "https://www.koreanfilm.or.kr/jsp/locKorea/filmOrgView.jsp?seq=2",
+      "content": "www.bfc.or.kr ＊ Subway stations and public facilities well organized and accessible for shooting as they are backed by a highly supportiveadministration＊ A variety of local scenes and bystreets with nostalgic landscapesIncentive programs open to international productions ＊ Filming location tips and provision of photos…",
+      "score": 0.36421204
+     },
+     {
+      "title": "Film Friendly Texas",
+      "url": "https://egrants@gov.texas.gov/film/page/fftx_overview",
+      "content": "# Film Friendly Texas ## Certification Steps: 3. Pass administratively enforceable filming guidelines that promote media production in a way that is both mutually beneficial for residents and industry professionals alike. View a sample document. 4. Submit photos of a minimum of five (5) filming locations in your commu…",
+      "score": 0.35745537
+     }
+    ]
+   },
+   {
+    "location": "BUS 47",
+    "query": "film shooting permit location BUS 47 Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+      "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+      "score": 0.43080574
+     },
+     {
+      "title": "Filming in Korea: Permits, Drones, Visas | Ace Production",
+      "url": "https://www.acepro.kr/filming-in-korea",
+      "content": "# Filming in Korea: what international producers ask before they come. ## Do you need a filming permit in Korea? ## In this guide There is no national or city-wide film permit in Korea. Every location is cleared separately with whoever controls it: a private owner for a café, house, office or factory; the district off…",
+      "score": 0.3710227
+     },
+     {
+      "title": "BFC (Busan Film Commission)",
+      "url": "https://www.koreanfilm.or.kr/jsp/locKorea/filmOrgView.jsp?seq=2",
+      "content": "www.bfc.or.kr ＊ Subway stations and public facilities well organized and accessible for shooting as they are backed by a highly supportiveadministration＊ A variety of local scenes and bystreets with nostalgic landscapesIncentive programs open to international productions ＊ Filming location tips and provision of photos…",
+      "score": 0.36863297
+     }
+    ]
+   },
+   {
+    "location": "BUS STOP",
+    "query": "film shooting permit location BUS STOP Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/faq/faq.html",
+      "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+      "score": 0.3935598
+     },
+     {
+      "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+      "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+      "content": "My Art My Rules # Do you need a permit to film or photograph in Japan? As of October 14, 2026: Filming on Japan's public roads needs a road use permit (dōro shiyō kyoka) from the police, the National Police Agency says. The Japan Film Commission says it helps productions get shooting permits. [...] ## Rules Location s…",
+      "score": 0.36749724
+     },
+     {
+      "title": "Attracting Film Production",
+      "url": "https://cdn.film.ca.gov/wp-content/uploads/2021/01/CFC-Attracting-Film-Production.pdf",
+      "content": "# table of contents ## introduction: what is film development? In most cases, the production manager, retained by the producer to hire staff and crew for a project, develops the shooting schedule and determines the necessity, cost and duration of a location shoot. Location scouts investigate possible sites, often with…",
+      "score": 0.34875605
+     }
+    ]
+   },
+   {
+    "location": "RIVER BRIDGE",
+    "query": "film shooting permit location RIVER BRIDGE Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+      "url": "https://www.acepro.kr/services/locations",
+      "content": "# Locations and permissions across Korea. Ace Production scouts locations and arranges shooting permissions across Korea for international productions. Korea has no central film permit: every location is cleared with its owner, district office or managing body, with regional film commissions helping on public space. […",
+      "score": 0.36863297
+     },
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/faq/faq.html",
+      "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+      "score": 0.3682921
+     },
+     {
+      "title": "Portugal Film Fixers for Lisbon, Porto & Island Shoots",
+      "url": "https://hoodlum.tv/where-we-work/film-production-support-in-portugal",
+      "content": "# Ultimate Filming Guide for Portugal ## Processing Time: 2 weeks ### Cost: Varies depending on nationality and embassy ### Issuing Organization: * Local administrative authorities, central government, municipalities, site owners, police, and other entities with jurisdiction * Portugal Film Commission (coordination an…",
+      "score": 0.33633107
+     }
+    ]
+   },
+   {
+    "location": "ALLEY",
+    "query": "film shooting permit location ALLEY Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+      "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+      "content": "# Do you need a permit to film or photograph in Japan? ## Rules Location shooting support runs through local film commissions, which are part of the nationwide Japan Film Commission network. Sources: Japan Film Commission (JFC): regional film commissions Checked against the official source on October 6, 2026. The Nati…",
+      "score": 0.41436553
+     },
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/faq/faq.html",
+      "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+      "score": 0.4055076
+     },
+     {
+      "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+      "url": "https://www.acepro.kr/services/locations",
+      "content": "# Locations and permissions across Korea. ## Permissions in Korea Korea does not issue one film permit. Each location is cleared separately: - Streets, parks and public buildings go through the district office (구청) or the managing agency, and in Seoul, Busan, Jeju and other regions the film commission can support the …",
+      "score": 0.39332676
+     }
+    ]
+   },
+   {
+    "location": "HOSPICE CORRIDOR",
+    "query": "film shooting permit location HOSPICE CORRIDOR Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+      "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+      "score": 0.42387533
+     },
+     {
+      "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+      "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+      "content": "# Do you need a permit to film or photograph in Japan? ## Rules Location shooting support runs through local film commissions, which are part of the nationwide Japan Film Commission network. Sources: Japan Film Commission (JFC): regional film commissions Checked against the official source on October 6, 2026. The Nati…",
+      "score": 0.39682758
+     },
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/faq/faq.html",
+      "content": "Generally, there is no separate location fee for filming in public places. However, certain locations, such as subways and parks, may charge fees. Once the filming location is confirmed, it is recommended to contact the relevant local film commission for guidance. For information on general procedures, please refer to…",
+      "score": 0.3938512
+     }
+    ]
+   },
+   {
+    "location": "HOSPICE ROOM",
+    "query": "film shooting permit location HOSPICE ROOM Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+      "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+      "score": 0.4115838
+     },
+     {
+      "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+      "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+      "content": "My Art My Rules # Do you need a permit to film or photograph in Japan? As of October 14, 2026: Filming on Japan's public roads needs a road use permit (dōro shiyō kyoka) from the police, the National Police Agency says. The Japan Film Commission says it helps productions get shooting permits. [...] ## Rules Location s…",
+      "score": 0.3986405
+     },
+     {
+      "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+      "url": "https://www.acepro.kr/services/locations",
+      "content": "# Locations and permissions across Korea. Ace Production scouts locations and arranges shooting permissions across Korea for international productions. Korea has no central film permit: every location is cleared with its owner, district office or managing body, with regional film commissions helping on public space. […",
+      "score": 0.38786423
+     }
+    ]
+   },
+   {
+    "location": "HOSPICE STEPS",
+    "query": "film shooting permit location HOSPICE STEPS Gimhae — public location rules, filming guidelines, local film commission",
+    "results": [
+     {
+      "title": "Korea Film Commissions & Industry Network",
+      "url": "https://engfilmkorea.or.kr/fliming/filmmaking.html",
+      "content": "Filming in public places In the case of filming in public places, you need to undergo an approval process with the authority having jurisdiction and the regional film commission. Following the process below is recommended. 01. Selection of Filming Locations The production company can ask the film commission for recomm…",
+      "score": 0.4318837
+     },
+     {
+      "title": "Do you need a permit to film or photograph in Japan? | My Art My Rules",
+      "url": "https://directory.myartmyrules.com/countries/japan/filming-permits",
+      "content": "# Do you need a permit to film or photograph in Japan? ## Rules Location shooting support runs through local film commissions, which are part of the nationwide Japan Film Commission network. Sources: Japan Film Commission (JFC): regional film commissions Checked against the official source on October 6, 2026. The Nati…",
+      "score": 0.41750893
+     },
+     {
+      "title": "Location Scouting & Permits, Seoul & Korea | Ace Production",
+      "url": "https://www.acepro.kr/services/locations",
+      "content": "# Locations and permissions across Korea. ## Permissions in Korea Korea does not issue one film permit. Each location is cleared separately: - Streets, parks and public buildings go through the district office (구청) or the managing agency, and in Seoul, Busan, Jeju and other regions the film commission can support the …",
+      "score": 0.40756917
+     }
+    ]
+   }
+  ]
+ }
+}
